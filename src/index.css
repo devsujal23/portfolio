@@ -1,0 +1,55 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  @apply bg-paper text-ink dark:bg-night dark:text-cloud font-body antialiased transition-colors duration-300;
+}
+
+::selection {
+  @apply bg-juniper/20 text-juniper-deep dark:bg-gold/20 dark:text-gold-soft;
+}
+
+/* visible keyboard focus */
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+textarea:focus-visible {
+  outline: 2px solid #1f6f5c;
+  outline-offset: 3px;
+  border-radius: 2px;
+}
+
+.dark a:focus-visible,
+.dark button:focus-visible,
+.dark input:focus-visible,
+.dark textarea:focus-visible {
+  outline-color: #c9a227;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+.eyebrow {
+  @apply font-mono text-xs tracking-[0.2em] uppercase text-juniper dark:text-gold;
+}
+
+.section-heading {
+  @apply font-display text-3xl sm:text-4xl font-semibold text-ink dark:text-cloud;
+}
+
+.container-px {
+  @apply px-6 sm:px-10 lg:px-16;
+}
