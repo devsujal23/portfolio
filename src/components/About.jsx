@@ -13,7 +13,7 @@ export default function About() {
         </div>
 
         <div>
-          <p className="eyebrow mb-4">Aboutsss</p>
+          <p className="eyebrow mb-4">About</p>
           <h2 className="section-heading mb-8">A little about me</h2>
 
           <div className="space-y-5 text-base sm:text-lg text-muted dark:text-cloud-muted max-w-2xl">
